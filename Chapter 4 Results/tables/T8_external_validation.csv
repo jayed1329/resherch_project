@@ -1,0 +1,121 @@
+Target,Inputs,Model,Test,R2_log,Median_abs_pct_error
+Production_kg,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Within primary (CV),0.8137823223688226,10.781087463992233
+Production_kg,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Within carp survey (CV),0.49380668577222037,38.69324396476452
+Production_kg,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Carp survey -> primary,0.7115584041399432,21.751234340036042
+Production_kg,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Primary -> carp survey,0.1580968559269441,41.35648571437458
+Production_kg,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Carp survey (all) -> value chain ponds,0.5103777328964176,29.571513876310995
+Production_kg,Full-cycle (with feed used),Random Forest,Within primary (CV),0.7727544889455382,11.756606117329529
+Production_kg,Full-cycle (with feed used),Random Forest,Within carp survey (CV),0.5568384449333381,31.228788985882158
+Production_kg,Full-cycle (with feed used),Random Forest,Carp survey -> primary,0.7726607986595263,15.943078418426765
+Production_kg,Full-cycle (with feed used),Random Forest,Primary -> carp survey,0.2956067145496851,40.015480862473964
+Production_kg,Full-cycle (with feed used),Random Forest,Carp survey (all) -> value chain ponds,0.4275075568166383,30.947144965384865
+Production_kg,Full-cycle (with feed used),Gradient Boosting,Within primary (CV),0.7722700531454565,11.92471053955143
+Production_kg,Full-cycle (with feed used),Gradient Boosting,Within carp survey (CV),0.5519771389007591,33.89346777193237
+Production_kg,Full-cycle (with feed used),Gradient Boosting,Carp survey -> primary,0.7855827286427961,15.1665152099215
+Production_kg,Full-cycle (with feed used),Gradient Boosting,Primary -> carp survey,0.3090406668285324,37.9534433963866
+Production_kg,Full-cycle (with feed used),Gradient Boosting,Carp survey (all) -> value chain ponds,0.4722681244043173,29.58440399613217
+Production_kg,Full-cycle (with feed used),XGBoost,Within primary (CV),0.7673611781758098,12.975295521410658
+Production_kg,Full-cycle (with feed used),XGBoost,Within carp survey (CV),0.5577782944588141,33.2241447234279
+Production_kg,Full-cycle (with feed used),XGBoost,Carp survey -> primary,0.7921005807087603,15.319515685025742
+Production_kg,Full-cycle (with feed used),XGBoost,Primary -> carp survey,0.2422334038430124,39.81808680522684
+Production_kg,Full-cycle (with feed used),XGBoost,Carp survey (all) -> value chain ponds,0.4708969706663889,30.30886713568124
+Production_kg,Feed used and feed type only,Linear on logs (Cobb-Douglas),Within primary (CV),0.8237334461329084,11.852637438210667
+Production_kg,Feed used and feed type only,Linear on logs (Cobb-Douglas),Within carp survey (CV),0.36877519405683884,44.35907641993889
+Production_kg,Feed used and feed type only,Linear on logs (Cobb-Douglas),Carp survey -> primary,0.6513336767202258,24.165637839570124
+Production_kg,Feed used and feed type only,Linear on logs (Cobb-Douglas),Primary -> carp survey,-0.12458659303721076,44.04282230882818
+Production_kg,Feed used and feed type only,Linear on logs (Cobb-Douglas),Carp survey (all) -> value chain ponds,0.328583325879656,38.91911006288762
+Production_kg,Feed used and feed type only,Random Forest,Within primary (CV),0.7574153405194527,11.017862351738923
+Production_kg,Feed used and feed type only,Random Forest,Within carp survey (CV),0.3760158529520234,40.50421303608967
+Production_kg,Feed used and feed type only,Random Forest,Carp survey -> primary,0.6479127453445174,21.48785965313793
+Production_kg,Feed used and feed type only,Random Forest,Primary -> carp survey,0.24977679920251827,40.894077589201714
+Production_kg,Feed used and feed type only,Random Forest,Carp survey (all) -> value chain ponds,0.3506422677241129,42.546190014250705
+Production_kg,Feed used and feed type only,Gradient Boosting,Within primary (CV),0.7159833829387235,13.543489686007263
+Production_kg,Feed used and feed type only,Gradient Boosting,Within carp survey (CV),0.40492782533814964,40.43826665801543
+Production_kg,Feed used and feed type only,Gradient Boosting,Carp survey -> primary,0.7031732781405535,17.439618510471284
+Production_kg,Feed used and feed type only,Gradient Boosting,Primary -> carp survey,0.10700839091836911,41.71934322046991
+Production_kg,Feed used and feed type only,Gradient Boosting,Carp survey (all) -> value chain ponds,0.383209849481125,34.55662181371294
+Production_kg,Feed used and feed type only,XGBoost,Within primary (CV),0.7249638570441765,14.114398757451971
+Production_kg,Feed used and feed type only,XGBoost,Within carp survey (CV),0.4099520680919331,40.378555936731296
+Production_kg,Feed used and feed type only,XGBoost,Carp survey -> primary,0.7082334268913609,14.490207414339917
+Production_kg,Feed used and feed type only,XGBoost,Primary -> carp survey,0.05050092859806543,42.89072363489774
+Production_kg,Feed used and feed type only,XGBoost,Carp survey (all) -> value chain ponds,0.3769134270510701,35.4178328420921
+Production_kg,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Within primary (CV),0.671641287114354,23.099131759189827
+Production_kg,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Within carp survey (CV),0.3793256568800542,43.61955377933013
+Production_kg,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Carp survey -> primary,0.2987891919844794,36.410722490750594
+Production_kg,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Primary -> carp survey,-0.047584893452033095,42.02475105394594
+Production_kg,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Carp survey (all) -> value chain ponds,0.4015145194064318,31.745364443211855
+Production_kg,Pre-harvest (no feed used),Random Forest,Within primary (CV),0.680062320787493,22.933605573308185
+Production_kg,Pre-harvest (no feed used),Random Forest,Within carp survey (CV),0.44788613757309115,35.38881910270072
+Production_kg,Pre-harvest (no feed used),Random Forest,Carp survey -> primary,0.5178866746085314,25.57677245339296
+Production_kg,Pre-harvest (no feed used),Random Forest,Primary -> carp survey,-0.12602525063773662,53.4913088939188
+Production_kg,Pre-harvest (no feed used),Random Forest,Carp survey (all) -> value chain ponds,0.2944671227732335,38.71805352127197
+Production_kg,Pre-harvest (no feed used),Gradient Boosting,Within primary (CV),0.7144132552222897,24.657008353968987
+Production_kg,Pre-harvest (no feed used),Gradient Boosting,Within carp survey (CV),0.4567048760347644,37.608826302764825
+Production_kg,Pre-harvest (no feed used),Gradient Boosting,Carp survey -> primary,0.6126524048730617,28.768489043945618
+Production_kg,Pre-harvest (no feed used),Gradient Boosting,Primary -> carp survey,-0.2328597628638993,51.22064428353836
+Production_kg,Pre-harvest (no feed used),Gradient Boosting,Carp survey (all) -> value chain ponds,0.333782098784269,35.27441930580451
+Production_kg,Pre-harvest (no feed used),XGBoost,Within primary (CV),0.7318650079953791,25.840403479485833
+Production_kg,Pre-harvest (no feed used),XGBoost,Within carp survey (CV),0.4635977961317062,36.39924800641971
+Production_kg,Pre-harvest (no feed used),XGBoost,Carp survey -> primary,0.6080000014621331,27.821579761101162
+Production_kg,Pre-harvest (no feed used),XGBoost,Primary -> carp survey,0.03347717645938919,42.4706562165339
+Production_kg,Pre-harvest (no feed used),XGBoost,Carp survey (all) -> value chain ponds,0.3261945707469994,36.06886059652802
+BCR,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Within primary (CV),0.07970212218326045,18.015485074253956
+BCR,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Within carp survey (CV),0.19282853803762426,35.303327348975444
+BCR,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Carp survey -> primary,-2.3226835233539815,34.82558217338697
+BCR,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Primary -> carp survey,-0.4311896485792026,50.35055376447662
+BCR,Full-cycle (with feed used),Linear on logs (Cobb-Douglas),Carp survey (all) -> value chain ponds,-0.01773626927298233,30.825228166683626
+BCR,Full-cycle (with feed used),Random Forest,Within primary (CV),0.21910611646672243,16.01875469190205
+BCR,Full-cycle (with feed used),Random Forest,Within carp survey (CV),0.19133392342963945,34.054038944308985
+BCR,Full-cycle (with feed used),Random Forest,Carp survey -> primary,-1.4266456810679493,29.974001514368087
+BCR,Full-cycle (with feed used),Random Forest,Primary -> carp survey,-0.3175859804960748,48.487217836950606
+BCR,Full-cycle (with feed used),Random Forest,Carp survey (all) -> value chain ponds,-0.07889140298766706,31.491571446724443
+BCR,Full-cycle (with feed used),Gradient Boosting,Within primary (CV),0.05233983052772142,17.90334091908316
+BCR,Full-cycle (with feed used),Gradient Boosting,Within carp survey (CV),0.21021334052635687,34.25536863428151
+BCR,Full-cycle (with feed used),Gradient Boosting,Carp survey -> primary,-1.3627903543321982,30.30385444807562
+BCR,Full-cycle (with feed used),Gradient Boosting,Primary -> carp survey,-0.3731893942081457,52.164623098760245
+BCR,Full-cycle (with feed used),Gradient Boosting,Carp survey (all) -> value chain ponds,0.014087754741821334,30.915324961931635
+BCR,Full-cycle (with feed used),XGBoost,Within primary (CV),0.01516392710269785,18.30583187047019
+BCR,Full-cycle (with feed used),XGBoost,Within carp survey (CV),0.21621525651012768,34.362803890553174
+BCR,Full-cycle (with feed used),XGBoost,Carp survey -> primary,-1.3851488237133305,30.8502604221022
+BCR,Full-cycle (with feed used),XGBoost,Primary -> carp survey,-0.3854106599426832,53.81185004369202
+BCR,Full-cycle (with feed used),XGBoost,Carp survey (all) -> value chain ponds,0.020046385948296552,30.93465022146914
+BCR,Feed used and feed type only,Linear on logs (Cobb-Douglas),Within primary (CV),0.05584534039841351,18.536243617647113
+BCR,Feed used and feed type only,Linear on logs (Cobb-Douglas),Within carp survey (CV),0.1929698155146999,35.36699555434167
+BCR,Feed used and feed type only,Linear on logs (Cobb-Douglas),Carp survey -> primary,-2.153904310378659,33.5627524443478
+BCR,Feed used and feed type only,Linear on logs (Cobb-Douglas),Primary -> carp survey,-0.08092389544716783,40.83237097246211
+BCR,Feed used and feed type only,Linear on logs (Cobb-Douglas),Carp survey (all) -> value chain ponds,-0.0035167187302176384,30.011576554770294
+BCR,Feed used and feed type only,Random Forest,Within primary (CV),0.009647380723617061,17.9872217297217
+BCR,Feed used and feed type only,Random Forest,Within carp survey (CV),0.10382451825001615,37.31772034674434
+BCR,Feed used and feed type only,Random Forest,Carp survey -> primary,-2.0205784436160728,27.225211994584225
+BCR,Feed used and feed type only,Random Forest,Primary -> carp survey,-0.068001488742091,40.0471755194626
+BCR,Feed used and feed type only,Random Forest,Carp survey (all) -> value chain ponds,-0.14949437179047198,33.52901723606965
+BCR,Feed used and feed type only,Gradient Boosting,Within primary (CV),-0.15480770008083816,19.34963224787416
+BCR,Feed used and feed type only,Gradient Boosting,Within carp survey (CV),0.1789543972069984,35.44309914264488
+BCR,Feed used and feed type only,Gradient Boosting,Carp survey -> primary,-1.6651745598543175,32.67679861286335
+BCR,Feed used and feed type only,Gradient Boosting,Primary -> carp survey,-0.062258543862249605,40.948127051541164
+BCR,Feed used and feed type only,Gradient Boosting,Carp survey (all) -> value chain ponds,0.0014082787133670172,29.528549945839664
+BCR,Feed used and feed type only,XGBoost,Within primary (CV),-0.2735407432115676,20.001451230547765
+BCR,Feed used and feed type only,XGBoost,Within carp survey (CV),0.18616057722046142,35.50018703892623
+BCR,Feed used and feed type only,XGBoost,Carp survey -> primary,-1.6500293640162251,32.367546437597014
+BCR,Feed used and feed type only,XGBoost,Primary -> carp survey,-0.12363333427167622,44.63588481317567
+BCR,Feed used and feed type only,XGBoost,Carp survey (all) -> value chain ponds,-0.0003067410824408867,30.127132773415244
+BCR,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Within primary (CV),0.13450473732129434,17.404478494751114
+BCR,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Within carp survey (CV),0.07670578844702185,37.48158352081141
+BCR,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Carp survey -> primary,-0.5599560973037101,22.90373409609916
+BCR,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Primary -> carp survey,-0.46227531423514656,52.636369052489314
+BCR,Pre-harvest (no feed used),Linear on logs (Cobb-Douglas),Carp survey (all) -> value chain ponds,-0.14005520122823456,32.53212395583465
+BCR,Pre-harvest (no feed used),Random Forest,Within primary (CV),0.23038664111998228,15.622960895677261
+BCR,Pre-harvest (no feed used),Random Forest,Within carp survey (CV),0.04417155827296415,38.23078921953966
+BCR,Pre-harvest (no feed used),Random Forest,Carp survey -> primary,-0.7058706552118101,24.78053814337598
+BCR,Pre-harvest (no feed used),Random Forest,Primary -> carp survey,-0.35085416385549495,50.22471137601894
+BCR,Pre-harvest (no feed used),Random Forest,Carp survey (all) -> value chain ponds,-0.31793384567161653,33.382847735631614
+BCR,Pre-harvest (no feed used),Gradient Boosting,Within primary (CV),0.06839536868120681,16.802210962081112
+BCR,Pre-harvest (no feed used),Gradient Boosting,Within carp survey (CV),0.1129897659237296,36.7444315385459
+BCR,Pre-harvest (no feed used),Gradient Boosting,Carp survey -> primary,-0.6009786177062908,23.061442314207696
+BCR,Pre-harvest (no feed used),Gradient Boosting,Primary -> carp survey,-0.4382236030036055,54.46481283886653
+BCR,Pre-harvest (no feed used),Gradient Boosting,Carp survey (all) -> value chain ponds,-0.14194324361269772,29.82199683817083
+BCR,Pre-harvest (no feed used),XGBoost,Within primary (CV),0.04502510433554019,15.066944834539267
+BCR,Pre-harvest (no feed used),XGBoost,Within carp survey (CV),0.11170808351680417,37.03274386435054
+BCR,Pre-harvest (no feed used),XGBoost,Carp survey -> primary,-0.6679593562616151,23.777227127113825
+BCR,Pre-harvest (no feed used),XGBoost,Primary -> carp survey,-0.36540317684994017,51.69395809853023
+BCR,Pre-harvest (no feed used),XGBoost,Carp survey (all) -> value chain ponds,-0.13229160588862676,30.211229776640202

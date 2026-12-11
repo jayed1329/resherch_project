@@ -1,0 +1,3 @@
+Feed_Type,Very fast,Fast,Moderate,Slow,Very slow,Rated fast or very fast (%),Chi_square_p (fast or very fast against the rest)
+Commercial,3,12,8,0,0,65.21739130434783,0.008849146244564093
+Local/Homemade,0,8,16,6,1,25.806451612903224,0.008849146244564093
